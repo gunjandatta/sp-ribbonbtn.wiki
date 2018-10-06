@@ -36,6 +36,11 @@ module.exports = (env, argv) => {
             filename: "demoRibbon" + (isDev ? "" : ".min") + ".js"
         },
 
+        // Resolve the file names
+        resolve: {
+            extensions: [".js", ".ts"]
+        },
+
         // Compiler Information
         module: {
             rules: [
