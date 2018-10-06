@@ -36,7 +36,6 @@ After refreshing the page, the ```My Info``` ribbon link will be available.
 
 Clicking on the link will display a loading dialog, and then the user's information.
 
-[[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/loadingDialog.png|alt=loading dialog]]
 [[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/userInfo.png|alt=user information]]
 
 ## Uninstall the solution
