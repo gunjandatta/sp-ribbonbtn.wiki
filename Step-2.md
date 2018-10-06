@@ -1,6 +1,6 @@
 # Configure Project
 
-We will go over the webpack configuration file, which will be used to compile and bundle our solution into a single javascript file.
+We will go over the configuration files, which will be used to compile and bundle our solution into a single javascript file.
 
 ## Update the Project Configuration
 
@@ -13,7 +13,24 @@ We will update the project's configuration (package.json) file, which was create
 }
 ```
 
-## Create the Configuration File
+## Create the Configuration Files
+
+### TypeScript
+
+Refer to [typescript's documentation](https://www.typescriptlang.org/docs/handbook/tsconfig-json.html) for an overview of the configuration file. In VS Code, create a file called ```tsconfig.json``` in the root folder.
+
+```
+{
+    "compilerOptions": {
+        "target": "es5"
+    },
+    "include": [
+        "src/**/*"
+    ]
+}
+```
+
+### Webpack
 
 Refer to [webpack's documentation](https://webpack.js.org/configuration/) for an overview of the configuration file. In VS Code, create a file called ```webpack.config.js``` in the root folder.
 
