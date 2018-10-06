@@ -1,3 +1,4 @@
+### [[Previous Step|Step 3]]
 
 # [myInfo.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonbtn/master/src/myInfo.ts)
 
@@ -49,3 +50,5 @@ export const MyInfo = () => {
     });
 }
 ```
+
+### [[Next Step|Step 5]]
