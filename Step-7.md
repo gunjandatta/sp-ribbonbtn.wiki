@@ -1,3 +1,5 @@
+### [[Previous Step|Step 6]]
+
 # Build the Solution
 
 ## Reference TypeScript
@@ -9,3 +11,5 @@ We want to reference typescript, since we didn't include it as part of the depen
 From the terminal, run ```npm run build``` to build the project. The typescript code and dependencies will be bundled into a single javascript file, in the dist folder.
 
 [[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/packageSolution.png|alt=packageSolution]]
+
+### [[Next Step|Step 8]]
