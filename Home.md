@@ -12,4 +12,5 @@ This demo will give a step-by-step tutorial of creating a custom ribbon button.
 - [[Create Project|Step 1]]
 - [[Configure Project|Step 2]]
 - [[Code Solution|Step 3]]
-- [[Demo|Step 4]]
+- [[Build Solution|Step 4]]
+- [[Demo|Step 5]]
