@@ -1,3 +1,5 @@
+### [[Next Step|Step 5]]
+
 # [index.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonbtn/master/src/index.ts)
 
 The main source file will create the global variable for this project.
@@ -29,3 +31,5 @@ window.addEventListener("load", () => {
     MyInfo();
 });
 ```
+
+### [[Next Step|Step 7]]
