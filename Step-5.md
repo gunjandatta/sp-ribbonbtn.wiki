@@ -28,7 +28,7 @@ export const Configuration = Helper.SPConfig({
                 Name: "MyInfo",
                 Title: "My Info",
                 Description: "Displays a 'My Info' link in the top ribbon row.",
-                ScriptSrc: "~sitecollection/siteassets/demoRibbon.js"
+                ScriptSrc: "~site/siteassets/demoRibbon.js"
             }
         ]
     }
