@@ -1,3 +1,5 @@
+### [[Previous Step|Step 1]]
+
 # Configure Project
 
 We will go over the configuration files, which will be used to compile and bundle our solution into a single javascript file.
@@ -84,3 +86,5 @@ module.exports = (env, argv) => {
     };
 }
 ```
+
+### [[Next Step|Step 3]]
