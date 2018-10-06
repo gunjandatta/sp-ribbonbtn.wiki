@@ -1,3 +1,5 @@
+### [[Previous Step|Step 7]]
+
 # Demo
 
 Now that we have built the solution, we'll demo it in SharePoint Online. These solutions are designed to work in SP 2013 and SharePoint Online Classic Pages only. For modern pages, you will need to use a SPFx project. Make sure you view the site in "Classic Mode".
