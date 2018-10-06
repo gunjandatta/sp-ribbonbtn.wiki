@@ -9,7 +9,7 @@ This demo will give a step-by-step tutorial of creating a custom ribbon button.
 
 ## Overview
 
-- [[Create Project]]
+- [[Step 1]]
 - [Configure Project](pages/step2)
 - [Code Solution](pages/step3)
 - [Demo](pages/step4)
