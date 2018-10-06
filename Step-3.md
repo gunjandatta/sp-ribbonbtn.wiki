@@ -1,3 +1,5 @@
+### [[Previous Step|Step 2]]
+
 # Code Solution
 
 Now that we have created and configured the project, it's time for the fun stuff...the code.
@@ -19,3 +21,5 @@ The configuration file will contain the logic for adding/removing the custom act
 ### Main Source
 
 The main source file will combine all of the project files together, into a global variable.
+
+### [[Next Step|Step 4]]
