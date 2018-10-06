@@ -1,4 +1,4 @@
-### [[Next Step|Step 4]]
+### [[Previous Step|Step 4]]
 
 # [cfg.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonbtn/master/src/cfg.ts)
 
