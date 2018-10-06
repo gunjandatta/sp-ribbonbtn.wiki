@@ -1,4 +1,4 @@
-### [[Next Step|Step 5]]
+### [[Previous Step|Step 5]]
 
 # [index.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonbtn/master/src/index.ts)
 
