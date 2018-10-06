@@ -12,4 +12,4 @@ npm init --y
 
 ### Example
 
-![Create Project](../images/createProject.png)
+[[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/createProject.png|alt=create project]]
