@@ -58,3 +58,5 @@ npm i --save-dev webpack webpack-cli ts-loader babel-loader
 ```
 
 [[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/installWebpack.png|alt=install webpack]]
+
+### [[Next Step|Step 2]]
