@@ -1,5 +1,5 @@
 
-# myInfo.ts
+# [myInfo.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonbtn/master/src/myInfo.ts)
 
 The [gd-sprest](https://gunjandatta.github.io) library has Helper components to make SharePoint development easier.
 
