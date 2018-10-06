@@ -21,8 +21,8 @@ import { Helper } from "gd-sprest";
 export const Configuration = Helper.SPConfig({
     // Custom Action Configuration
     CustomActionCfg: {
-        // Target the Site Collection
-        Site: [
+        // Target the Web
+        Web: [
             {
                 Location: "ScriptLink",
                 Name: "MyInfo",
