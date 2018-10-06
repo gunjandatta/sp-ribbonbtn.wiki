@@ -1,3 +1,5 @@
+### [[Next Step|Step 4]]
+
 # [cfg.ts](https://raw.githubusercontent.com/gunjandatta/sp-ribbonbtn/master/src/cfg.ts)
 
 The [gd-sprest](https://gunjandatta.github.io/topics/automation) library has Helper components to make SharePoint development easier.
@@ -34,3 +36,5 @@ export const Configuration = Helper.SPConfig({
     }
 });
 ```
+
+### [[Next Step|Step 6]]
