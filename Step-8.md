@@ -45,7 +45,7 @@ Clicking on the link will display a loading dialog, and then the user's informat
 To uninstall the solution, simply run the following:
 
 ```
-DemoRibbon.Configuration.install();
+DemoRibbon.Configuration.uninstall();
 ```
 
 [[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/uninstallSolution.png|alt=uninstall solution]]
