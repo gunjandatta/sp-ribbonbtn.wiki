@@ -15,8 +15,6 @@ import { Helper } from "gd-sprest";
 Utilize the intellisense to help build the configuration. The configuration has the ability to create custom actions against the site collection and/or web. We will create a custom action that will be deployed against the web for this demo.
 
 ```
-import { Helper } from "gd-sprest";
-
 /**
  * Configuration
  */
