@@ -24,9 +24,6 @@ Refer to [typescript's documentation](https://www.typescriptlang.org/docs/handbo
 ```
 {
     "compilerOptions": {
-        "lib": [
-            "dom", "es2015"
-        ],
         "target": "es5"
     },
     "include": [
