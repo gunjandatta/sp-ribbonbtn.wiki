@@ -32,7 +32,7 @@ export const MyInfo = () => {
                 // Create the element to contain the user information
                 let elUserInfo = document.createElement("div");
                 elUserInfo.innerHTML = [
-                    '<h1>' + userInfo["Title"] + '</h1>',
+                    '<h1>' + userInfo.Title + '</h1>',
                     '<h3>Email Address: ' + userInfo.Email + '</h3>',
                     '<h3>Site Admin: ' + (userInfo.IsSiteAdmin ? "Yes" : "No") + '</h3>'
                 ].join('\n');
