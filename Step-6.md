@@ -25,11 +25,8 @@ window["DemoRibbon"] = { Configuration };
 Since the custom action loads this library, we'll want to create an instance of the ribbon link when it's loaded. We'll want to wait for the page to be loaded, to ensure the top ribbon element is available.
 
 ```
-// Wait for the page to be loaded
-window.addEventListener("load", () => {
-    // Create an instance of the ribbon
-    MyInfo();
-});
+// Create an instance of the ribbon
+MyInfo();
 ```
 
 ### [[Next Step|Step 7]]
