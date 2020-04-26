@@ -2,6 +2,10 @@
 
 This demo will give a step-by-step tutorial of creating a custom ribbon button.
 
+[[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/ribbonButton.png|alt=ribbon button]]
+
+[[https://github.com/gunjandatta/sp-ribbonbtn/blob/master/images/userInfo.png|alt=user information]]
+
 ## Required Tools
 
 - [NodeJS](https://nodejs.org/en/)
